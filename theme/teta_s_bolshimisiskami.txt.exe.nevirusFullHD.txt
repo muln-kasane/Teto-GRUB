@@ -1,0 +1,51 @@
+# Global properties
+title-text: ""
+desktop-color: "#DECBB7"
+terminal-font: "SouthGhetto Regular 27"
+terminal-left: "0"
+terminal-top: "0"
+terminal-width: "100%"
+terminal-height: "100%"
+terminal-border: "0"
+
+title-text: ""
+desktop-image: "tetobackFullHD.png"
+desktop-image-scale-method: "crop"
+desktop-image-h-align: "center"
+desktop-image-v-align: "center"
+desktop-color: "#e96177"
+
+# Boot menu
++ boot_menu {
+  left = 5%
+  top = 25%
+  width = 50%
+  height = 50%
+  item_font = "SouthGhetto Regular 27"
+  item_color = "#e96177"
+  selected_item_color = "#f7f0f5"
+  item_height = 48
+  item_spacing = 8
+}
+
+# Countdown message
++ label {
+  left = 5%
+  top = 90%
+  width = 50%
+  id = "__timeout__"
+  text = "Teto make automatic boot in %d"
+  color = "#e96177"
+  font = "SouthGhetto Regular 27"
+}
+
+# Navigation keys hint 
++ label {
+  left = 5%
+  top = 70%
+  width = 50%
+  # EN
+  text = "↑/↓ - NAVIGATE     C - COMMAND     ↲ - CONFIRM"
+  color = "#e96177"
+  font = "SouthGhetto Regular 27"
+}
